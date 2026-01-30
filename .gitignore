@@ -1,0 +1,7 @@
+*.o
+*.d
+websocket-server
+test_protocol
+.DS_Store
+build/
+*.dSYM/
